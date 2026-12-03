@@ -73,7 +73,7 @@ jobs:
           RELEASE_VERSION: ${{ steps.version.outputs.value }}
           PRE_RELEASE: ${{ inputs.pre-release || false }}
         run: |
-          args=("${RELEASE_VERSION}" data/* --title "${RELEASE_VERSION}" --generate-notes)
+          args=("${RELEASE_VERSION}" data/* --title "${RELEASE_VERSION}" --target "$GITHUB_SHA" --generate-notes)
           if [ "$PRE_RELEASE" = "true" ]; then
             args+=(--prerelease)
           fi

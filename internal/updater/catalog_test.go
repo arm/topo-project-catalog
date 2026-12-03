@@ -21,7 +21,11 @@ func TestWriteCatalog(t *testing.T) {
 					XTopo: XTopo{
 						Name:        "death-star-trench-run",
 						Description: "Use the Force to benchmark impossible shots",
-						Features:    []string{"X-wing", "Astromech", "Proton torpedoes"},
+						Requirements: []Requirement{
+							{Description: "X-wing", Expression: "X_wing"},
+							{Description: "Astromech", Expression: "Astromech"},
+							{Description: "Proton torpedoes", Expression: "Proton_torpedoes"},
+						},
 					},
 					URL: "ssh://death-star.example",
 					Ref: "rebellion",

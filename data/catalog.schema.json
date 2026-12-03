@@ -80,19 +80,25 @@
         "description": {
           "type": "string"
         },
-        "features": {
-          "description": "Optional list of hardware, runtime, or platform features used by the project.",
+        "requirements": {
+          "description": "Optional list of requirements for the project.",
           "oneOf": [
             {
               "type": "array",
               "items": {
-                "type": "string",
-                "minLength": 1
+                "type": "object",
+                "required": ["expression"],
+                "additionalProperties": false,
+                "properties": {
+                  "description": {
+                    "type": "string"
+                  },
+                  "expression": {
+                    "type": "string"
+                  }
+                }
               },
               "uniqueItems": true
-            },
-            {
-              "type": "null"
             }
           ]
         },

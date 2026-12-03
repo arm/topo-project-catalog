@@ -29,9 +29,9 @@ func TestCatalogSchema(t *testing.T) {
 			require.NoError(t, err)
 			project := Project{
 				XTopo: XTopo{
-					Name:        "Hello World",
-					Description: "A friendly project",
-					Features:    []string{"web"},
+					Name:         "Hello World",
+					Description:  "A friendly project",
+					Requirements: []Requirement{{Description: "web", Expression: "web"}},
 				},
 				URL: "https://github.com/Arm-Examples/topo-welcome.git",
 				Ref: "main",

@@ -51,7 +51,13 @@ jobs:
           if [ "$PRE_RELEASE" = "true" ]; then
             version="$(svu prerelease --prerelease pre)"
           else
-            version="$(svu next --always)"
+            while read -r tag; do
+              if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+                git tag --delete "$tag"
+              fi
+            done < <(git tag --list 'v*')
+
+            version="$(svu next --tag.mode current)"
           fi
           echo "value=$version" >> "$GITHUB_OUTPUT"
 

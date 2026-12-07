@@ -80,21 +80,19 @@
         "description": {
           "type": "string"
         },
-        "features": {
-          "description": "Optional list of hardware, runtime, or platform features used by the project.",
-          "oneOf": [
-            {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "minLength": 1
-              },
-              "uniqueItems": true
-            },
-            {
-              "type": "null"
+        "requirements": {
+          "description": "Optional list of requirements for the project.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["expression"],
+            "additionalProperties": false,
+            "properties": {
+              "description": { "type": "string" },
+              "expression": { "type": "string" }
             }
-          ]
+          },
+          "uniqueItems": true
         },
         "parameters": {
           "description": "Optional dictionary of parameter definitions used for parameterized projects.",

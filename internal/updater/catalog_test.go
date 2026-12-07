@@ -19,9 +19,9 @@ func TestWriteCatalog(t *testing.T) {
 			Projects: []Project{
 				{
 					XTopo: XTopo{
-						Name:        "death-star-trench-run",
-						Description: "Use the Force to benchmark impossible shots",
-						Features:    []string{"X-wing", "Astromech", "Proton torpedoes"},
+						Name:         "death-star-trench-run",
+						Description:  "Use the Force to benchmark impossible shots",
+						Requirements: []Requirement{{Description: "Requires an X-wing", Expression: "true"}},
 					},
 					URL: "ssh://death-star.example",
 					Ref: "rebellion",

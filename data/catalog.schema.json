@@ -81,7 +81,8 @@
           "type": "string"
         },
         "features": {
-          "description": "Deprecated. Topo versions after 15.0.0 ignore this property. Use requirements instead to describe hardware, runtime, or platform requirements for the project.",
+          "deprecated": true,
+          "description": "This property is deprecated and may be ignored.",
           "type": ["array", "null"],
           "items": {
             "type": "string",

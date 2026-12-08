@@ -80,6 +80,15 @@
         "description": {
           "type": "string"
         },
+        "features": {
+          "description": "Legacy list of hardware, runtime, or platform features used by the project.",
+          "type": ["array", "null"],
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
         "requirements": {
           "description": "Optional list of requirements for the project.",
           "oneOf": [

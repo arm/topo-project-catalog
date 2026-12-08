@@ -32,6 +32,7 @@ func TestCatalogSchema(t *testing.T) {
 					Name:         "Hello World",
 					Description:  "A friendly project",
 					Requirements: []Requirement{{Description: "web", Expression: "web"}},
+					Features:     []string{"web"},
 				},
 				URL: "https://github.com/Arm-Examples/topo-welcome.git",
 				Ref: "main",

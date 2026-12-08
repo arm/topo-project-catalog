@@ -17,6 +17,8 @@ x-topo:
   description: A friendly project
   features:
     - web
+  requirements:
+    - expression: "true"
   parameters:
     username:
       description: User name
@@ -35,6 +37,8 @@ x-topo:
 			},
 		}
 		assert.Equal(t, want, got.Parameters)
+		assert.Equal(t, []string{"web"}, got.Features)
+		assert.Equal(t, []Requirement{{Expression: "true"}}, got.Requirements)
 	})
 
 	t.Run("reads deprecated args as parameters", func(t *testing.T) {

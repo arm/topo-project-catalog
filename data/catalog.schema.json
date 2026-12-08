@@ -36,11 +36,13 @@
         },
         "required": {
           "type": "boolean",
-          "description": "If true, implementations must enforce input or error."
+          "description": "Whether the project requires a value for this parameter. This property is deprecated and may be ignored.",
+          "deprecated": true
         },
         "default": {
           "type": "string",
-          "description": "Value used if user skips input (only valid when not required)."
+          "description": "The default value declared for this parameter. This property is deprecated and may be ignored.",
+          "deprecated": true
         },
         "example": {
           "type": "string",

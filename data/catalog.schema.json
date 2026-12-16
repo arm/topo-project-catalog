@@ -36,11 +36,13 @@
         },
         "required": {
           "type": "boolean",
-          "description": "If true, implementations must enforce input or error."
+          "description": "Whether the project requires a value for this parameter. This property is deprecated and may be ignored.",
+          "deprecated": true
         },
         "default": {
           "type": "string",
-          "description": "Value used if user skips input (only valid when not required)."
+          "description": "The default value declared for this parameter. This property is deprecated and may be ignored.",
+          "deprecated": true
         },
         "example": {
           "type": "string",
@@ -80,19 +82,37 @@
         "description": {
           "type": "string"
         },
-        "requirements": {
-          "description": "Optional list of requirements for the project.",
-          "type": "array",
+        "features": {
+          "deprecated": true,
+          "description": "This property is deprecated and may be ignored.",
+          "type": ["array", "null"],
           "items": {
-            "type": "object",
-            "required": ["expression"],
-            "additionalProperties": false,
-            "properties": {
-              "description": { "type": "string" },
-              "expression": { "type": "string" }
-            }
+            "type": "string",
+            "minLength": 1
           },
           "uniqueItems": true
+        },
+        "requirements": {
+          "description": "Optional list of requirements for the project.",
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["condition"],
+                "additionalProperties": false,
+                "properties": {
+                  "description": {
+                    "type": "string"
+                  },
+                  "condition": {
+                    "type": "string"
+                  }
+                }
+              },
+              "uniqueItems": true
+            }
+          ]
         },
         "parameters": {
           "description": "Optional dictionary of parameter definitions used for parameterized projects.",

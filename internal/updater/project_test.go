@@ -15,9 +15,11 @@ func TestNewProject(t *testing.T) {
 x-topo:
   name: Hello World
   description: A friendly project
+  features:
+    - web
   requirements:
     - description: Requires a compatible target
-      expression: "true"
+      condition: "true"
   parameters:
     username:
       description: User name
@@ -35,8 +37,9 @@ x-topo:
 				Example:     "alice",
 			},
 		}
-		assert.Equal(t, []Requirement{{Description: "Requires a compatible target", Expression: "true"}}, got.Requirements)
 		assert.Equal(t, want, got.Parameters)
+		assert.Equal(t, []string{"web"}, got.Features)
+		assert.Equal(t, []Requirement{{Description: "Requires a compatible target", Condition: "true"}}, got.Requirements)
 	})
 
 	t.Run("reads deprecated args as parameters", func(t *testing.T) {

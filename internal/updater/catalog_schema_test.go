@@ -31,7 +31,8 @@ func TestCatalogSchema(t *testing.T) {
 				XTopo: XTopo{
 					Name:         "Hello World",
 					Description:  "A friendly project",
-					Requirements: []Requirement{{Expression: "true"}},
+					Requirements: []Requirement{{Description: "web", Condition: "web"}},
+					Features:     []string{"web"},
 				},
 				URL: "https://github.com/Arm-Examples/topo-welcome.git",
 				Ref: "main",

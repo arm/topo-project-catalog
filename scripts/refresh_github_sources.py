@@ -18,10 +18,10 @@ class UpdatedRepo:
 def markdown_table(repos: list[UpdatedRepo]) -> str:
     if not repos:
         return ""
-    header = "| Repository | Old SHA | New SHA | Diff |\n| --- | --- | --- | --- |"
+    header = "| Repository | Diff | SHA change |\n| --- | --- | --- |"
     rows = "\n".join(
-        f"| {repo.repo} | `{repo.old_sha}` | `{repo.new_sha}` | "
-        f"[Compare]({repo.compare_url()}) |"
+        f"| {repo.repo} | [Compare]({repo.compare_url()}) | "
+        f"`{repo.old_sha[:8]}` → `{repo.new_sha[:8]}` |"
         for repo in repos
     )
     return f"{header}\n{rows}"

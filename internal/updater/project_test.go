@@ -33,12 +33,10 @@ x-topo:
 		want := map[string]Parameter{
 			"username": {
 				Description: "User name",
-				Required:    true,
 				Example:     "alice",
 			},
 		}
 		assert.Equal(t, want, got.Parameters)
-		assert.Equal(t, []string{"web"}, got.Features)
 		assert.Equal(t, []Requirement{{Description: "Requires a compatible target", Condition: "true"}}, got.Requirements)
 	})
 
@@ -61,8 +59,6 @@ x-topo:
 		want := map[string]Parameter{
 			"username": {
 				Description: "User name",
-				Required:    true,
-				Default:     "alice",
 			},
 		}
 		assert.Equal(t, want, got.Parameters)
@@ -115,7 +111,6 @@ x-topo:
 		want := map[string]Parameter{
 			"username": {
 				Description: "User name",
-				Required:    true,
 				Example:     "alice",
 			},
 		}

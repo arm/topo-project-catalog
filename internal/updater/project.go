@@ -19,7 +19,6 @@ type Project struct {
 type XTopo struct {
 	Name         string               `json:"name"`
 	Description  string               `json:"description"`
-	Features     []string             `json:"features,omitempty"`
 	Requirements []Requirement        `json:"requirements,omitempty"`
 	Parameters   map[string]Parameter `json:"parameters,omitempty"`
 }
@@ -31,8 +30,6 @@ type Requirement struct {
 
 type Parameter struct {
 	Description string         `json:"description,omitempty"`
-	Required    bool           `json:"required,omitempty"`
-	Default     string         `json:"default,omitempty"`
 	Example     string         `json:"example,omitempty"`
 	Hints       map[string]any `json:"hints,omitempty"`
 }
@@ -41,7 +38,6 @@ func (t *XTopo) UnmarshalYAML(node *yaml.Node) error {
 	type rawXTopo struct {
 		Name         string               `yaml:"name"`
 		Description  string               `yaml:"description"`
-		Features     []string             `yaml:"features"`
 		Requirements []Requirement        `yaml:"requirements"`
 		Parameters   map[string]Parameter `yaml:"parameters,omitempty"`
 		Args         map[string]Parameter `yaml:"args,omitempty"`
@@ -54,7 +50,6 @@ func (t *XTopo) UnmarshalYAML(node *yaml.Node) error {
 
 	t.Name = raw.Name
 	t.Description = raw.Description
-	t.Features = raw.Features
 	t.Requirements = raw.Requirements
 	t.Parameters = raw.Parameters
 	if len(t.Parameters) == 0 && len(raw.Args) > 0 {

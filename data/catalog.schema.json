@@ -34,16 +34,6 @@
           "type": "string",
           "description": "Context displayed in user prompts."
         },
-        "required": {
-          "type": "boolean",
-          "description": "Whether the project requires a value for this parameter. This property is deprecated and may be ignored.",
-          "deprecated": true
-        },
-        "default": {
-          "type": "string",
-          "description": "The default value declared for this parameter. This property is deprecated and may be ignored.",
-          "deprecated": true
-        },
         "example": {
           "type": "string",
           "description": "Hint text displayed in help and prompts."
@@ -81,16 +71,6 @@
         },
         "description": {
           "type": "string"
-        },
-        "features": {
-          "deprecated": true,
-          "description": "This property is deprecated and may be ignored.",
-          "type": ["array", "null"],
-          "items": {
-            "type": "string",
-            "minLength": 1
-          },
-          "uniqueItems": true
         },
         "requirements": {
           "description": "Optional list of requirements for the project.",

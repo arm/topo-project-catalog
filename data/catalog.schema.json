@@ -99,13 +99,13 @@
               "type": "array",
               "items": {
                 "type": "object",
-                "required": ["expression"],
+                "required": ["condition"],
                 "additionalProperties": false,
                 "properties": {
                   "description": {
                     "type": "string"
                   },
-                  "expression": {
+                  "condition": {
                     "type": "string"
                   }
                 }

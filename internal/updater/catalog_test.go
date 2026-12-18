@@ -22,9 +22,9 @@ func TestWriteCatalog(t *testing.T) {
 						Name:        "death-star-trench-run",
 						Description: "Use the Force to benchmark impossible shots",
 						Requirements: []Requirement{
-							{Description: "X-wing", Expression: "X_wing"},
-							{Description: "Astromech", Expression: "Astromech"},
-							{Description: "Proton torpedoes", Expression: "Proton_torpedoes"},
+							{Description: "X-wing", Condition: "X_wing"},
+							{Description: "Astromech", Condition: "Astromech"},
+							{Description: "Proton torpedoes", Condition: "Proton_torpedoes"},
 						},
 					},
 					URL: "ssh://death-star.example",

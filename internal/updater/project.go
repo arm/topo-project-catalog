@@ -26,7 +26,7 @@ type XTopo struct {
 
 type Requirement struct {
 	Description string `json:"description,omitempty"`
-	Expression  string `json:"expression,omitempty"`
+	Condition   string `json:"condition,omitempty"`
 }
 
 type Parameter struct {

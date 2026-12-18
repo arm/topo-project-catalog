@@ -24,8 +24,8 @@ type XTopo struct {
 }
 
 type Requirement struct {
-	Description string `json:"description,omitempty" yaml:"description,omitempty"`
-	Condition   string `json:"condition,omitempty" yaml:"condition"`
+	Description string `json:"description,omitempty"`
+	Condition   string `json:"condition,omitempty"`
 }
 
 type Parameter struct {

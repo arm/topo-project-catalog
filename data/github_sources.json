@@ -5,5 +5,5 @@
 	{"repo": "Arm-Examples/topo-executorch-image-classifier", "sha": "2bee62ec5cdf41ef4f1c0bda9e2dc31000fc02a8"},
 	{"repo": "Arm-Examples/topo-onnx-text-generator", "sha": "a2f6c7959e1eeabc29d7c0394ca50baef57a9264"},
 	{"repo": "Arm-Examples/topo-simd-visual-benchmark", "sha": "39edd3a69f44223c299675f680115855c5c8ff43"},
-	{"repo": "Arm-Examples/composable-ai-perception-object-detection", "sha": "642d23cc097078631cd27bc5c2c5200e1d8edc59"}
+	{"repo": "Arm-Examples/composable-ai-perception-object-detection", "sha": "d2076e466d1d33f74417f1b335ad6ef78d0ef93f"}
 ]

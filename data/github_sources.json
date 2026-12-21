@@ -4,6 +4,6 @@
 	{"repo": "Arm-Examples/topo-llama-web-ui", "sha": "5a0a0e194d67d7263636f4ae8d4ff52c949bb850"},
 	{"repo": "Arm-Examples/topo-executorch-image-classifier", "sha": "2bee62ec5cdf41ef4f1c0bda9e2dc31000fc02a8"},
 	{"repo": "Arm-Examples/topo-onnx-text-generator", "sha": "a2f6c7959e1eeabc29d7c0394ca50baef57a9264"},
-	{"repo": "Arm-Examples/topo-simd-visual-benchmark", "sha": "39edd3a69f44223c299675f680115855c5c8ff43"},
+	{"repo": "Arm-Examples/topo-simd-visual-benchmark", "sha": "ab816c2a66762b66441c50ac23e0d78e83a05db8"},
 	{"repo": "Arm-Examples/composable-ai-perception-object-detection", "sha": "d2076e466d1d33f74417f1b335ad6ef78d0ef93f"}
 ]

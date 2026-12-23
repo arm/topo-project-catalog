@@ -1,9 +1,9 @@
 [
 	{"repo": "Arm-Examples/topo-welcome", "sha": "0b8170eb5f163265a86a1f180eaaf5eb3a1170bb"},
-	{"repo": "Arm-Examples/topo-lightbulb-moment", "sha": "db0027a11a4b3fce90bda0c9ff960338a0fe0252"},
+	{"repo": "Arm-Examples/topo-lightbulb-moment", "sha": "9ca8a2d9ca4bcd0d13d13f677c665150f2179b14"},
 	{"repo": "Arm-Examples/topo-llama-web-ui", "sha": "5a0a0e194d67d7263636f4ae8d4ff52c949bb850"},
 	{"repo": "Arm-Examples/topo-executorch-image-classifier", "sha": "2bee62ec5cdf41ef4f1c0bda9e2dc31000fc02a8"},
-	{"repo": "Arm-Examples/topo-onnx-text-generator", "sha": "a2f6c7959e1eeabc29d7c0394ca50baef57a9264"},
+	{"repo": "Arm-Examples/topo-onnx-text-generator", "sha": "6bc0dac730c52103c3d74690da1866259a28d400"},
 	{"repo": "Arm-Examples/topo-simd-visual-benchmark", "sha": "ab816c2a66762b66441c50ac23e0d78e83a05db8"},
 	{"repo": "Arm-Examples/composable-ai-perception-object-detection", "sha": "d2076e466d1d33f74417f1b335ad6ef78d0ef93f"}
 ]
